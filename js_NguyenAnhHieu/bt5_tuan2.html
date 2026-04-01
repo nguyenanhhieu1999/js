@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bai tap tuan 2</title>
+</head>
+<body>
+    <div id="container"></div>
+    <script>
+
+    const products=[
+        {id:1,
+        name:"TV",
+        price:"1000",
+        detail:"TV Sony",sale:"SALE50%OF"},
+
+        {id:2,
+        name:"may lanh",
+        price:"1000",
+        detail:"may lanh Sony",sale:"SALE30%OF"},
+
+        {id:3,
+        name:"Dien thoai",
+        price:"500",
+        detail:"DT iPhone",sale:"SALE10%OF"},
+
+        {id:4,
+        name:"laptop",
+        price:"700",
+        detail:"Lap top Dell",sale:"0"},
+
+        {id:5,
+        name:"man hinh laptop",
+        price:"700",
+        detail:" màn hinh lap top Siba",sale:"0"},
+    ];
+
+    let product1=products[0];
+
+    let kyTuDau=product1.name.charAt(0);
+    console.log("Ký tự đầu là:",kyTuDau);
+
+    let chuHoa=product1.detail.toUpperCase();
+    console.log("Viết hoa:",chuHoa);
+
+    let kt =product1.name.includes("iPhone");
+    console.log("Có chứa:",kt);
+
+    let vt=product1.detail.indexOf("màn");
+    console.log("Vị trí từ màn la:",vt);
+
+    let kethop=
+            "Ten: " + product1.name + "\n" +
+            "Chi tiet: " + product1.detail;
+    console.log(kethop);
+
+    let chuoi="Laptop Dell, Smartphone Samsung, Tablet iPad";
+    let mang=chuoi.split(",");
+    console.log(mang);
+
+    let sale="SALE50%OFF";
+    let kq=sale.replace("Sale","");
+    console.log(kq);
+
+    function chuanHoa(str){
+        str =str.trim().replace(/\s+/g," ");
+        str=str.toLowerCase().split(" ").map(cv =>
+        cv.charAt(0).toUpperCase()+ cv.slice(1)).join(" ");
+        return str;
+    
+        
+    }
+
+    let chuanHoaSP=chuanHoa(product1.name);
+    console.log("Tên chuẩn hóa:",chuanHoaSP);
+
+
+    
+    </script>
+    
+    
+    
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script/test.js"></script>
+    <title>Bai 6</title>
+</head>
+<body>
+    <div id="div1"></div>
+    <div id="div2"></div>
+    <div id="div3"></div>
+    <div id="div4"></div>
+    <script>
+        let number= prompt("Nhao vao 1 so:");
+        number= Number(number);
+        if(Number.isInteger(number)&& number > 0){
+            document.getElementById("div1").innerHTML="Ban nhap vao gtri n="+ number;
+
+            let stars= "";
+            for(let i=0;i<=number;i++){
+                stars +="* ";
+            }
+            document.getElementById("div2").innerHTML=stars;
+
+        let button= "";
+        for(let i=1;i<=number;i++){
+            button +=  "<button>Button"+i+"</button>"+"\t";
+        }
+        document.getElementById("div3").innerHTML=button;
+
+        let list="<ul>";
+            for(let i=0;i<=number;i++){
+                list +="<li>Item"+i+"</li>";
+
+            }
+            list+="</ul>";
+        document.getElementById("div4").innerHTML=list;
+        } else
+            document.getElementById("div1").innerHTML="Khong phai so nguyen duong";
+            
+            
+    </script>
+    
+</body>
+</html>

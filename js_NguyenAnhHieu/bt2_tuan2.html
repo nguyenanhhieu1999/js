@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bai tap tuan 2</title>
+</head>
+<body>
+    <div id="div1"></div>
+    <script>
+    let timeLeft=prompt("Nhap thoi gian:(s)");
+    timeLeft= Number(timeLeft);
+    let intervalId=null;
+
+    if(Number.isInteger(timeLeft)&& timeLeft > 0){
+        const countdownStep =()=>{
+        const timeDiv=document.getElementById("div1");
+        if (timeLeft>0){
+            timeDiv.innerHTML="Thoi gian con lai la:"+timeLeft+"s";
+            timeLeft--;
+        }else{
+            timeDiv.innerHTML="Het thoi gian";
+            clearInterval(intervalId);
+        }
+        
+    }
+
+    const startCountDown = ()=>{
+        intervalId=setInterval(countdownStep,1000);
+    }
+    startCountDown();
+    
+    } else
+        alert("Phai nhap thoi gian = so");
+    
+
+    </script>
+    
+    
+    
+</body>
+</html>

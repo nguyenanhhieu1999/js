@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bai tap tuan 2</title>
+</head>
+<body>
+    <div id="div1"></div>
+    <script>
+    //Literal 
+    const product1 ={
+        id:1,
+        name:"TV",
+        price:"1000",
+        detail:"TV Sony",
+        showDetail: function(){
+            console.log("Id ",this.id);
+            console.log("Name ",this.name);
+            console.log("Price ",this.price);
+            console.log("Detail ",this.detail);
+
+        }
+    }
+    product1.showDetail();
+
+    //new Object().
+    const product2=new Object();
+    product2.id=2;
+    product2.name="Tu lanh";
+    product2.price="10000";
+    product2.detail="Tu lanh samsung";
+    product2.showDetail=function(){
+        console.log("Id ",this.id);
+        console.log("Name ",this.name);
+        console.log("Price ",this.price);
+        console.log("Detail ",this.detail);
+    }
+    product2.showDetail();
+
+    //Constructor
+    function Product(id,name,price,detail){
+        this.id=id;
+        this.name=name;
+        this.price=price;
+        this.detail=detail;
+        this.showDetail=function(){
+            console.log("Id ",this.id);
+            console.log("Name ",this.name);
+            console.log("Price ",this.price);
+            console.log("Detail ",this.detail);
+        }
+    }
+    const product3=new Product(3,"May giat","2000","may giat Pana");
+    product3.showDetail();
+
+    //class
+    class ProductClass{
+        constructor(id,name,price,detail){
+            this.id=id;
+            this.name=name;
+            this.price=price;
+            this.detail=detail;
+        }
+        showDetail(){
+            console.log("Id ",this.id);
+            console.log("Name ",this.name);
+            console.log("Price ",this.price);
+            console.log("Detail ",this.detail);
+        }
+    }
+    const product4=new ProductClass(4,"Dien Thoai","500","Nokia");
+    product4.showDetail();
+    </script>
+    
+    
+    
+</body>
+</html>

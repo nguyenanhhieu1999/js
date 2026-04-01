@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bai tap tuan 2</title>
+</head>
+<body>
+    <div id="div1"></div>
+    <div id="div2"></div>
+    <div id="div3"></div>
+    <script>
+        let n= prompt("Nhap n:");
+        n= Number(n);
+        function gt1(n){
+            if(n===0){
+                return 1;
+            }
+            if(n<0){
+                alert("Khong co gthua cua so <0");
+                return null;
+            }else{
+                return n* gt1(n-1);
+            }
+        }
+        document.getElementById("div1").innerHTML="Gt1="+gt1(n);
+
+        const gt2= function(n){
+            if(n===0){
+                return 1;
+            }
+            if(n<0){
+                alert("Khong co gthua cua so <0");
+                return null;
+            }else{
+                return n* gt2(n-1);
+            }
+        };
+        document.getElementById("div2").innerHTML="Gt2="+gt2(n);
+
+        const gt3=(n)=>{
+            if(n===0){
+                return 1;
+            }
+            if(n<0){
+                alert("Khong co gthua cua so <0");
+                return null;
+            }else{
+                return n* gt3(n-1);
+            }
+        };
+        document.getElementById("div3").innerHTML="Gt3="+gt3(n);
+    </script>
+    
+</body>
+</html>

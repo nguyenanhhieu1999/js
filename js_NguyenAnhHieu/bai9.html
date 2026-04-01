@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script/test.js"></script>
+    <title>Bai 9</title>
+</head>
+<body>
+    <script>
+        let a=5;
+        let b=-3;
+        let c=6;
+
+        let can=Math.sqrt(a).toFixed(2);
+        let luyThua=Math.pow(a,c);
+        let gttd=Math.abs(b)
+        let CV=2*Math.PI*a;
+        let DT=Math.PI*a*a;
+        let max=Math.max(a,b,c);
+        let min=Math.min(a,b,c);
+        let DinhDangCV=CV.toLocaleString();
+        let ten=prompt("Nhập họ tên của bạn:");
+        let trongLuong=prompt("Nhập trọng lượng của bạn:");
+
+        document.write("Căn bậc 2 : " + can + "<br>");
+        document.write("Lũy thừa : " + luyThua + "<br>");
+        document.write("Gttd : " + gttd + "<br>");
+        document.write("Chu vi : " + CV + "<br>");
+        document.write("Diện tích : " + DT + "<br>");
+        document.write("Max : " + max + "<br>");
+        document.write("Min : " + min + "<br>");
+        document.write("Định dạng CV : " + DinhDangCV + "<br>");
+        document.write("Họ tên là : " + ten + "<br>");
+        document.write("Trọng lượng : " + trongLuong + "<br>");
+        
+        
+    </script>
+    
+</body>
+</html>
